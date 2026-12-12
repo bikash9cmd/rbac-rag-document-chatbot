@@ -1,7 +1,5 @@
 # RBAC RAG Document Chatbot: a company assistant that only knows what you're allowed to know
 
-[![Try it live](https://img.shields.io/badge/Try%20it%20live-gopya.onrender.com-46E3B7?logo=render)](https://gopya.onrender.com)
-
 Gopya is an internal chatbot for a company's own documents, built as retrieval augmented
 generation (RAG) with **role-based access control enforced inside the vector store query**. A
 finance officer asking about the power tariff gets the tariff with a citation. An operator asking
